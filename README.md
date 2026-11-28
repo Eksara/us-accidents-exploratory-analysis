@@ -37,9 +37,8 @@ An exploratory data analysis and statistical profiling pipeline examining **7.7+
 ### Weather Sensor Missingness Structure
 | Nullity Matrix | Nullity Correlation |
 | :---: | :---: |
-| <img width="3046" height="1422" alt="01_missing_matrix" src="https://github.com/user-attachments/assets/2bb0f34e-8a9e-4f2b-8433-50ec1b0463e2" />
-| <img width="2366" height="1638" alt="02_missing_heatmap" src="https://github.com/user-attachments/assets/e05e7ae2-dd49-4d2d-b177-07468b4ca1a1" />
-|
+| <img width="3046" height="1422" alt="01_missing_matrix" src="https://github.com/user-attachments/assets/2bb0f34e-8a9e-4f2b-8433-50ec1b0463e2" /> |
+<img width="2366" height="1638" alt="02_missing_heatmap" src="https://github.com/user-attachments/assets/e05e7ae2-dd49-4d2d-b177-07468b4ca1a1" /> |
 
 ## Quickstart
 
