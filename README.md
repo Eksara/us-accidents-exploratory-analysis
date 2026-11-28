@@ -27,15 +27,19 @@ An exploratory data analysis and statistical profiling pipeline examining **7.7+
 ## Visual Gallery
 
 ### Mixed-Type Non-Linear Correlation ($\phi_K$)
-![PhiK Correlation](outputs/03_phik_correlation.png)
+![PhiK Correlation]<img width="1500" height="1200" alt="03_phik_correlation" src="https://github.com/user-attachments/assets/d3c14ae3-2b6c-4f9d-a0f0-3848fd71b316" />
+
 
 ### Road Infrastructure Co-Occurrence (UpSet Plot)
-![Road Features UpSet](outputs/04_road_features_upset.png)
+![Road Features UpSet]<img width="1070" height="949" alt="04_road_features_upset" src="https://github.com/user-attachments/assets/8bfd8832-0843-449d-88db-723e27eb4d01" />
+
 
 ### Weather Sensor Missingness Structure
 | Nullity Matrix | Nullity Correlation |
 | :---: | :---: |
-| ![Missing Matrix](outputs/01_missing_matrix.png) | ![Missing Heatmap](outputs/02_missing_heatmap.png) |
+| <img width="3046" height="1422" alt="01_missing_matrix" src="https://github.com/user-attachments/assets/2bb0f34e-8a9e-4f2b-8433-50ec1b0463e2" />
+) | <img width="2366" height="1638" alt="02_missing_heatmap" src="https://github.com/user-attachments/assets/e05e7ae2-dd49-4d2d-b177-07468b4ca1a1" />
+ |
 
 ## Quickstart
 
